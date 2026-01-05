@@ -1,0 +1,17 @@
+[package]
+name = "jumprs"
+version = "0.1.0"
+edition = "2024"
+description = "Unified API for reading directory jumper databases (zoxide, z, autojump, fasd)"
+authors = ["thrashr888"]
+license = "MIT"
+repository = "https://github.com/thrashr888/jumprs"
+keywords = ["directory", "jump", "zoxide", "autojump", "frecency"]
+categories = ["filesystem", "command-line-utilities"]
+
+[dependencies]
+dirs = "6.0"
+thiserror = "2.0"
+
+[dev-dependencies]
+tempfile = "3.14"
